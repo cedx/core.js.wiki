@@ -16,3 +16,6 @@ For detailed instructions, see the [installation guide](Installation).
 
 ## Usage
 Sorry, there is nothing to see here for the moment.
+
+## See also
+- [API reference](https://cedx.github.io/core)
