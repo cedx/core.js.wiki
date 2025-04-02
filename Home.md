@@ -1,5 +1,5 @@
 Base library of [Cédric Belin](https://belin.io), full stack developer,
-implemented in [CoffeeScript](https://coffeescript.org).
+implemented in [TypeScript](https://www.typescriptlang.org).
 
 > [!CAUTION]
 > This library is dedicated to personal/side projects.  
@@ -18,4 +18,4 @@ For detailed instructions, see the [installation guide](Installation).
 Sorry, there is nothing to see here for the moment.
 
 ## See also
-- [API reference](https://cedx.github.io/core)
+- [API reference](https://cedx.github.io/core.js)
