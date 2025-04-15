@@ -6,7 +6,7 @@ implemented in [TypeScript](https://www.typescriptlang.org).
 > **Use at your own risk!** No support will be provided.
 
 ## Quick start
-Install the latest version of **Belin.io Core** with [npm](https://www.npmjs.com) package manager:
+Install the latest version of **Belin.io Core for JS** with [npm](https://www.npmjs.com) package manager:
 
 ```shell
 npm install @cedx/core
